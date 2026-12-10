@@ -1,0 +1,198 @@
+{
+  "mode": "new",
+  "input_id": "example-solar-desalination-5min",
+  "audience": "interdisciplinary",
+  "max_slides": 4,
+  "max_seconds": 300,
+  "show_citation_footer": true,
+  "sources": [
+    {
+      "id": "S1",
+      "file": "paper_excerpt.md",
+      "locator": "Section 1, p. 1 (Motivation & Prior Limit)",
+      "evidence_kind": "prior_work"
+    },
+    {
+      "id": "S2",
+      "file": "paper_excerpt.md",
+      "locator": "Section 2, p. 2, Fig. 1 (Bi-Layer Schematic)",
+      "evidence_kind": "schematic_diagram"
+    },
+    {
+      "id": "S3",
+      "file": "paper_excerpt.md",
+      "locator": "Section 3, p. 4, Table 1 & Fig. 2A (1-Sun Experimental Data, n=5)",
+      "evidence_kind": "experimental_data"
+    },
+    {
+      "id": "S4",
+      "file": "paper_excerpt.md",
+      "locator": "Section 4, p. 6 (Limitations & Scope)",
+      "evidence_kind": "method_spec"
+    }
+  ],
+  "slides": [
+    {
+      "id": "s01_title",
+      "layout": 0,
+      "role": "title",
+      "title": "Bi-Layer Photothermal Hydrogel Accelerates 1-Sun Desalination",
+      "claim": "Decoupling solar heating from brine supply raises evaporation to 2.48 kg m^-2 h^-1 without salt crusting.",
+      "seconds": 35,
+      "evidence": ["S1", "S3"],
+      "placeholders": [
+        {
+          "idx": 1,
+          "paragraphs": [
+            {
+              "text": "Synthetic Offline Example | 5-Minute Interdisciplinary Academic Talk",
+              "evidence": ["S1"]
+            }
+          ]
+        }
+      ],
+      "notes": {
+        "guide": "Welcome everyone. Today I will show how separating solar absorption from brine transport solves both heat loss and salt clogging in solar desalination.",
+        "transition": "First, let us pinpoint why existing single-layer absorbers stall under steady 1-sun light."
+      }
+    },
+    {
+      "id": "s02_design",
+      "layout": 1,
+      "role": "method",
+      "title": "Thermal Decoupling Stops Downward Heat Loss & Salt Crusting",
+      "claim": "A 0.4 mm photothermal top layer over a 4.0 mm low-conductivity hydrogel prevents bulk heating and enables overnight salt back-diffusion.",
+      "seconds": 75,
+      "evidence": ["S1", "S2"],
+      "placeholders": [
+        {
+          "idx": 1,
+          "paragraphs": [
+            {
+              "text": "**Prior Bottleneck:** Single-layer sponges lose heat to bulk water and crust with salt within 10 h.",
+              "font_pt": 18,
+              "evidence": ["S1"]
+            },
+            {
+              "text": "**Top Absorber (0.4 mm):** Carbon-nanotube film localizes 1-sun solar heating strictly at the interface.",
+              "font_pt": 18,
+              "evidence": ["S2"]
+            },
+            {
+              "text": "**Insulating Sponge (4.0 mm):** Macroporous PVA/alginate (k = 0.21 W m^-1 K^-1) blocks conductive loss.",
+              "font_pt": 18,
+              "evidence": ["S2"]
+            },
+            {
+              "text": "**Self-Cleaning Channels:** Vertical capillary pores replenish brine and diffuse salt downward overnight.",
+              "font_pt": 18,
+              "evidence": ["S2"]
+            }
+          ]
+        }
+      ],
+      "notes": {
+        "guide": "Notice that this slide describes the physical architecture (schematic concept, not yet empirical proof). Emphasize how the low thermal conductivity sponge isolates heat at the evaporating surface.",
+        "transition": "Now let us examine the measured 1-sun desalination numbers across five replicate devices.",
+        "questions": "If asked about fabrication cost, note that PVA and alginate are commodity polymers; exact cost analysis is outside the paper scope."
+      }
+    },
+    {
+      "id": "s03_results",
+      "layout": 5,
+      "role": "result_primary",
+      "title": "Bi-Layer Hydrogel Achieves 2.48 kg m^-2 h^-1 & 92.6% Efficiency",
+      "claim": "Evaporation rate rises 61% over single-layer carbon baseline with zero salt fouling over 72 h in 10 wt% NaCl.",
+      "seconds": 115,
+      "evidence": ["S3"],
+      "elements": [
+        {
+          "id": "chart_evap",
+          "kind": "chart",
+          "chart_type": "column",
+          "box_inches": [0.6, 1.6, 6.2, 4.9],
+          "categories": ["Bulk Water", "Single-Layer\n(Baseline)", "Bi-Layer\n(Ours)"],
+          "units": "Evaporation Rate (kg m^-2 h^-1)",
+          "data_labels": true,
+          "number_format": "0.00",
+          "series": [
+            {
+              "label": "1-Sun Flux (Mean, n=5)",
+              "values": [0.42, 1.54, 2.48],
+              "evidence": ["S3"]
+            }
+          ],
+          "evidence": ["S3"]
+        },
+        {
+          "id": "tbl_metrics",
+          "kind": "table",
+          "box_inches": [7.1, 1.8, 5.6, 3.2],
+          "font_pt": 13,
+          "rows": [
+            ["System", "Flux (kg/m2/h)", "Eff. (%)", "Fouling"],
+            ["Bulk Water", "0.42 +/- 0.04", "28.4", "N/A"],
+            ["Single-Layer", "1.54 +/- 0.08", "71.2", "10 h"],
+            ["Bi-Layer (Ours)", "2.48 +/- 0.11", "92.6", ">72 h (none)"]
+          ],
+          "evidence": ["S3"]
+        },
+        {
+          "id": "txt_cond",
+          "kind": "text",
+          "box_inches": [7.1, 5.2, 5.6, 1.1],
+          "font_pt": 13,
+          "color_hex": "#334155",
+          "text": "**Test Conditions:** 1.0 kW m^-2 simulated solar light, 25 C ambient, 45% RH, 10 wt% NaCl brine, n = 5 independent devices.",
+          "evidence": ["S3"]
+        }
+      ],
+      "notes": {
+        "guide": "Direct listeners first to the three column heights on the left: jumping from 0.42 for bulk water and 1.54 for the single-layer baseline to 2.48 kg per square meter per hour for our bi-layer hydrogel.",
+        "figure_reading": "Then scan the rightmost column of the table: beyond speed, the crucial engineering win is eliminating salt crusting across 72 continuous hours in concentrated 10% brine.",
+        "caveats": "All values report mean +/- SD over n = 5 lab devices at 25 C and 45% relative humidity.",
+        "transition": "Before concluding, let us be transparent about what has not been tested yet."
+      }
+    },
+    {
+      "id": "s04_limits",
+      "layout": 1,
+      "role": "limitations",
+      "title": "Takeaway & Open Validation Gaps Before Field Deployment",
+      "claim": "Strong indoor benchmark gains require outdoor wind, biofouling, and >30-day durability studies next.",
+      "seconds": 65,
+      "evidence": ["S3", "S4"],
+      "placeholders": [
+        {
+          "idx": 1,
+          "paragraphs": [
+            {
+              "text": "**Core Takeaway:** Interface thermal insulation + vertical salt back-diffusion reaches 92.6% efficiency at 1 sun.",
+              "font_pt": 18,
+              "evidence": ["S3"]
+            },
+            {
+              "text": "**Indoor-Only Testing:** Current results hold under steady 25 C lab illumination without wind convection.",
+              "font_pt": 18,
+              "evidence": ["S4"]
+            },
+            {
+              "text": "**Natural Seawater Gap:** Marine biofouling and multi-ion scaling remain unmeasured in real seawater.",
+              "font_pt": 18,
+              "evidence": ["S4"]
+            },
+            {
+              "text": "**Longevity Boundary:** Mechanical stability beyond 30 days is slated for follow-up outdoor trials.",
+              "font_pt": 18,
+              "evidence": ["S4"]
+            }
+          ]
+        }
+      ],
+      "notes": {
+        "guide": "Close by pairing our headline 92.6% indoor efficiency with three honest field-deployment boundaries so reviewers immediately see our scope rigor.",
+        "questions": "If asked how wind affects evaporation, explain that convective air flow can boost flux further but also increases convective heat loss, which motivates outdoor field trials."
+      }
+    }
+  ]
+}

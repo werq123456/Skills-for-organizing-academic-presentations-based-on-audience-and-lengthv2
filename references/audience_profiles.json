@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Audience x Duration academic presentation planning profiles for paper-to-ppt-forge.",
+  "speaking_rate": {
+    "en_words_per_min": { "min": 120, "target": 145, "max": 170 },
+    "zh_chars_per_min": { "min": 180, "target": 220, "max": 265 }
+  },
+  "duration_profiles": {
+    "lightning_5min": {
+      "duration_seconds": 300,
+      "recommended_slides": [4, 6],
+      "max_bullets_per_slide": 3,
+      "max_words_per_bullet_en": 12,
+      "max_chars_per_bullet_zh": 22,
+      "default_arc": [
+        { "role": "title", "pct_time": 8, "purpose": "Title, authors, core thesis hook" },
+        { "role": "motivation", "pct_time": 18, "purpose": "Single bottleneck & concrete research gap" },
+        { "role": "method", "pct_time": 24, "purpose": "Core mechanism/architecture (1 schematic)" },
+        { "role": "main_result", "pct_time": 34, "purpose": "Headline quantitative evidence (1 primary figure/chart)" },
+        { "role": "conclusion", "pct_time": 16, "purpose": "Key takeaway, 1-2 honest limits, next step" }
+      ]
+    },
+    "conference_10min": {
+      "duration_seconds": 600,
+      "recommended_slides": [8, 12],
+      "max_bullets_per_slide": 4,
+      "max_words_per_bullet_en": 15,
+      "max_chars_per_bullet_zh": 28,
+      "default_arc": [
+        { "role": "title", "pct_time": 6, "purpose": "Title, affiliation, venue, 1-sentence take-home" },
+        { "role": "motivation", "pct_time": 14, "purpose": "Problem importance, prior baseline limit, research question" },
+        { "role": "method_overview", "pct_time": 16, "purpose": "System/experimental design overview" },
+        { "role": "method_key_detail", "pct_time": 12, "purpose": "Critical technical/experimental innovation & controls" },
+        { "role": "result_primary", "pct_time": 20, "purpose": "Primary benchmark / experimental finding with units & uncertainty" },
+        { "role": "result_ablation_or_mechanism", "pct_time": 18, "purpose": "Ablation, subgroup, or mechanistic validation" },
+        { "role": "limitations_conclusion", "pct_time": 14, "purpose": "Scope boundaries, honest limitations, main contributions" }
+      ]
+    },
+    "seminar_15min": {
+      "duration_seconds": 900,
+      "recommended_slides": [12, 16],
+      "max_bullets_per_slide": 5,
+      "max_words_per_bullet_en": 16,
+      "max_chars_per_bullet_zh": 30,
+      "default_arc": [
+        { "role": "title", "pct_time": 5, "purpose": "Title, authors, outline hook" },
+        { "role": "background", "pct_time": 15, "purpose": "Field context, prior work contrast, gap" },
+        { "role": "method", "pct_time": 25, "purpose": "Design rationale, formulation/protocol, setup & controls" },
+        { "role": "results", "pct_time": 35, "purpose": "2-4 focused claim slides anchored by figures/tables" },
+        { "role": "analysis_limits", "pct_time": 12, "purpose": "Error analysis, sensitivity, failure modes & limitations" },
+        { "role": "takeaways", "pct_time": 8, "purpose": "Synthesis & open questions for discussion" }
+      ]
+    },
+    "defense_25min": {
+      "duration_seconds": 1500,
+      "recommended_slides": [18, 25],
+      "max_bullets_per_slide": 5,
+      "max_words_per_bullet_en": 18,
+      "max_chars_per_bullet_zh": 32,
+      "default_arc": [
+        { "role": "title", "pct_time": 4, "purpose": "Title, committee info, thesis statement" },
+        { "role": "background_gap", "pct_time": 14, "purpose": "Literature positioning & explicit hypotheses" },
+        { "role": "methodology", "pct_time": 24, "purpose": "Full experimental/theoretical workflow & validation protocol" },
+        { "role": "results_suite", "pct_time": 38, "purpose": "Sequential claim-evidence slides with exact statistical reporting" },
+        { "role": "discussion_limits", "pct_time": 12, "purpose": "Threats to validity, alternative explanations, limitations" },
+        { "role": "conclusion_future", "pct_time": 8, "purpose": "Contributions summary & future roadmap (plus Q&A backup notes)" }
+      ]
+    }
+  },
+  "audience_profiles": {
+    "domain_specialist": {
+      "label": "Domain Specialists / Peer Conference",
+      "jargon_policy": "Retain canonical symbols, metrics, baselines, p-values/CI/SD, and exact experimental conditions.",
+      "emphasis": "Novelty over strongest SOTA baseline, experimental rigor, ablations, failure cases.",
+      "notes_focus": "Anticipate technical methodology critiques, hyperparameters/reagent details, and statistical assumptions."
+    },
+    "interdisciplinary": {
+      "label": "Interdisciplinary / General Scientific Audience",
+      "jargon_policy": "Define specialist acronyms on first mention; translate equations into physical/biological intuition.",
+      "emphasis": "Why the problem matters broadly, intuitive visual workflow, headline effect size & significance.",
+      "notes_focus": "Provide accessible analogies, walk through figure axes step-by-step, move granular protocols to Q&A cues."
+    },
+    "committee_defense": {
+      "label": "Thesis / Grant Review Committee",
+      "jargon_policy": "Precise scientific terminology with explicit distinction between own work vs prior literature.",
+      "emphasis": "Clear hypotheses, rigorous controls, sample sizes (n), error definitions, feasibility & limitations.",
+      "notes_focus": "Explicitly prepare defense Q&A answers for limitations, confounding variables, and scope boundaries."
+    },
+    "executive_industry": {
+      "label": "Executive / Clinical / Translational Stakeholders",
+      "jargon_policy": "Plain high-signal phrasing; foreground effect magnitude, cost/speed gain, and decision readiness.",
+      "emphasis": "Problem impact, practical performance gain, deployment constraints, and risks/uncertainty.",
+      "notes_focus": "Keep technical derivations in Q&A notes; emphasize actionable interpretation and validation gaps."
+    }
+  },
+  "evidence_kinds": {
+    "experimental_data": "Quantitative measurement, benchmark table, or empirical plot from this paper.",
+    "schematic_diagram": "Conceptual mechanism, pipeline architecture, or experimental setup schematic (NOT empirical proof).",
+    "prior_work": "Published baseline, reference figure, or background context from cited literature (must be attributed).",
+    "method_spec": "Mathematical formulation, protocol parameter, or algorithm definition from this paper."
+  }
+}
